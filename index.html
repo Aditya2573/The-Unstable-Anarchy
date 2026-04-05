@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Unstable Anarchy | Minecraft Server</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+<!-- Navigation -->
+<nav>
+    <h2>🪓 The Unstable Anarchy</h2>
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#status">Status</a></li>
+        <li><a href="#rules">Rules</a></li>
+        <li><a href="#plugins">Plugins</a></li>
+        <li><a href="#join">Join</a></li>
+        <li><button onclick="toggleDarkMode()">🌙</button></li>
+    </ul>
+</nav>
+
+<!-- Header -->
+<header>
+    <h1>Welcome to The Unstable Anarchy!</h1>
+    <p>IP: <strong>play.myserver.com</strong> | Version: 1.20</p>
+</header>
+
+<!-- About Section -->
+<section id="about" class="reveal">
+    <h2>About The Unstable Anarchy</h2>
+    <p>Welcome to <strong>The Unstable Anarchy!</strong> A Minecraft server with adventure and suspense. Survive the dangerous <strong>Lifesteal</strong> and show your building skills in our <strong>Build's Studio</strong>.</p>
+    
+    <p>This amazing server was created by <strong>Forsakeno</strong> and <strong>DarkAngelMVP</strong>. If you have any doubts, don’t hesitate to reach out to our moderators. Join our <a href="https://discord.gg/5vXV5s7q" target="_blank" style="color:#ffd60a;">Discord server</a> for updates and announcements.</p>
+    
+    <img src="images/server.jpg" alt="Minecraft Server">
+</section>
+
+<!-- Features Section -->
+<section id="features" class="reveal">
+    <h2>Server Features</h2>
+    <ul>
+        <li>Custom Survival World 🌎</li>
+        <li>Mini-Games: Parkour, Spleef, PvP 🏆</li>
+        <li>Economy & Shops 💰</li>
+        <li>Daily Events & Challenges 🎉</li>
+        <li>Friendly Moderators 👮‍♂️</li>
+    </ul>
+</section>
+
+<!-- Server Status Section -->
+<section id="status" class="reveal">
+    <h2>Server Status</h2>
+    <p id="serverStatus">Checking status...</p>
+    <button onclick="checkStatus()">Refresh Status</button>
+</section>
+
+<!-- Rules Section -->
+<section id="rules" class="reveal">
+    <h2>Server Rules</h2>
+    
+    <div class="accordion">
+        <button class="accordion-btn">1. Chat Rules</button>
+        <div class="accordion-content">
+            <p>1.1 The only supported language is English. Speak foreign languages only in DMs <strong>(Warn/Mute 5–15min)</strong></p>
+            <p>1.2 Spamming the chat with letters, similar, or the same phrases is not allowed. <strong>(Warning/Mute 15m–2h)</strong></p>
+            <p>1.3 Swearing is allowed but not at other players. <strong>(Warning/Mute 30m–2h)</strong></p>
+            <p>1.4 Making fun of mental/physical disorders is not allowed. <strong>(Warning/Mute 30m–2h)</strong></p>
+            <p>1.5 Always respect others and do not purposely annoy people. <strong>(Warning/Mute 45m/Ban 15m)</strong></p>
+            <p>1.6 Politics and religion must be kept out of chat. <strong>(Warning/Mute 15m–60m)</strong></p>
+            <p>1.7 Advertising other servers is not allowed. <strong>(Mute 1h/P ban)</strong></p>
+            <p>1.8 Begging for ranks, fly, creative mode, etc is not allowed. <strong>(Warning/Mute 30m)</strong></p>
+            <p>1.9 Disrespecting staff team is not allowed. <strong>(Warning/Mute 30m–1d)</strong></p>
+            <p>1.10 Leaking player info without consent is not allowed. <strong>(Mute 1–7d/P Ban)</strong></p>
+            <p>1.11 Any racial discrimination is prohibited. <strong>(Mute 1d)</strong></p>
+        </div>
+        
+        <button class="accordion-btn">2. Build Rules</button>
+        <div class="accordion-content">
+            <p>2.1 No death traps for players. <strong>(Ban 1–7d)</strong></p>
+            <p>2.2 Griefing any build not yours is prohibited. <strong>(Ban 3–14d)</strong></p>
+            <p>2.3 Inappropriate builds/signs are not allowed. <strong>(Warning/Ban 1d)</strong></p>
+            <p>2.4 Claiming builds not yours is allowed, but claim may be removed if builder asks.</p>
+            <p>2.5 Exploiting bugs/glitches is prohibited. <strong>(Ban 1–7d)</strong></p>
+            <p>2.6 Spam killing to farm kills is prohibited. <strong>(Stats reset / ban 1–3d)</strong></p>
+        </div>
+
+        <button class="accordion-btn">3. Account Rules</button>
+        <div class="accordion-content">
+            <p>3.1 Your account is your responsibility.</p>
+            <p>3.2 Selling/sharing accounts is prohibited. <strong>(Ban FOREVER + Account reset)</strong></p>
+            <p>3.3 Impersonating others prohibited. <strong>(Warning/Ban 1w/Ban forever)</strong></p>
+            <p>3.4 Inappropriate usernames prohibited. <strong>(Ban forever)</strong></p>
+        </div>
+
+        <button class="accordion-btn">4. Hacking & Illegal Activity</button>
+        <div class="accordion-content">
+            <p>4.1 Hack clients, cheat packs, or auto clickers prohibited. <strong>(Ban 1d/Ban forever)</strong></p>
+            <p>4.2 Using weights/tape on mouse prohibited. <strong>(Warnings)</strong></p>
+            <p>4.3 Macro scripts prohibited. <strong>(Warning/Ban 1d)</strong></p>
+        </div>
+
+        <button class="accordion-btn">5. Voting Rules</button>
+        <div class="accordion-content">
+            <p>5.1 VPN voting more than once/24h prohibited. <strong>(Warning/Ban 1–5d + Reward reset)</strong></p>
+        </div>
+
+        <button class="accordion-btn">6. Punished Account Rules</button>
+        <div class="accordion-content">
+            <p>6.1 Using alt to bypass punishments results in alt ban.</p>
+            <p>6.2 Only 1 punishment counts if banned on alt permanently.</p>
+        </div>
+
+        <button class="accordion-btn">7. Scamming / Exchanges</button>
+        <div class="accordion-content">
+            <p>7.1 Scamming players prohibited. <strong>(Warning/Ban 7–14d)</strong></p>
+            <p>7.2 Real-money trades allowed at your own risk.</p>
+        </div>
+
+        <button class="accordion-btn">8. Payment Rules</button>
+        <div class="accordion-content">
+            <p>8.1 No refunds for digital items.</p>
+            <p>8.2 Chargebacks/legal actions cause bans. <strong>(IP Ban FOREVER + Account reset)</strong></p>
+            <p>8.3 Contact staff with receipt if payment issues.</p>
+        </div>
+
+        <button class="accordion-btn">9. Donator Command Rules</button>
+        <div class="accordion-content">
+            <p>9.1 Offensive prefix/suffix/nickname prohibited. <strong>(Warnings/Ban 1w)</strong></p>
+            <p>9.2 Using donator commands to harm server/players prohibited. <strong>(Ban 5d/Ban forever)</strong></p>
+        </div>
+    </div>
+</section>
+
+<!-- Plugins Section -->
+<section id="plugins" class="reveal">
+    <h2>Installed Plugins</h2>
+    <ul>
+        <li>EssentialsX</li>
+        <li>WorldEdit</li>
+        <li>LuckPerms</li>
+    </ul>
+</section>
+
+<!-- Join Section -->
+<section id="join" class="reveal">
+    <h2>Join The Unstable Anarchy</h2>
+    <p>IP: <strong>play.myserver.com</strong></p>
+    <div class="join-buttons">
+        <a href="minecraft://play.myserver.com"><button>Join in Minecraft</button></a>
+        <a href="https://play.myserver.com" target="_blank"><button>Open Website</button></a>
+        <button onclick="copyIP()">Copy IP</button>
+    </div>
+    <p id="copiedMessage" style="display:none; color:#ffd60a;">IP Copied!</p>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>The Unstable Anarchy | Hosted on GitHub Pages</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

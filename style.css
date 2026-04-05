@@ -1,0 +1,126 @@
+/* Basic setup */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    background: linear-gradient(to bottom, #0d1b2a, #1b263b);
+    color: #fff;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    background: #162447;
+    padding: 10px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav h2 { color: #e43f5a; }
+nav ul { display: flex; list-style: none; flex-wrap: wrap; }
+nav li { margin: 5px 10px; }
+nav a { color: #fff; text-decoration: none; transition: 0.3s; }
+nav a:hover { color: #e43f5a; }
+nav button { background: none; border: none; color: #fff; cursor: pointer; font-size: 20px; }
+
+/* Header */
+header {
+    text-align: center;
+    padding: 50px 20px;
+    background: linear-gradient(to right, #1b263b, #415a77);
+}
+
+header h1 { font-size: 45px; color: #ffd60a; margin-bottom: 10px; }
+header p { font-size: 20px; color: #fff; }
+
+/* Sections */
+section {
+    padding: 20px 50px;
+    margin: 20px auto;
+    max-width: 1000px;
+    background: rgba(255,255,255,0.05);
+    border-radius: 15px;
+    backdrop-filter: blur(5px);
+}
+
+section:hover { transform: scale(1.02); transition: 0.3s; }
+
+/* Join buttons */
+.join-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.join-buttons button, .join-buttons a button {
+    padding: 10px 20px;
+    background: #ffd60a;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.join-buttons button:hover, .join-buttons a button:hover {
+    background: #e43f5a;
+    color: #fff;
+}
+
+/* Footer */
+footer {
+    background: #0d1b2a;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Scroll Reveal */
+.reveal { opacity: 0; transform: translateY(60px); transition: 1s; }
+.reveal.active { opacity: 1; transform: translateY(0); }
+
+/* Accordion for Rules */
+.accordion-btn {
+    background-color: #1b263b;
+    color: #ffd60a;
+    cursor: pointer;
+    padding: 12px 20px;
+    width: 100%;
+    border: none;
+    text-align: left;
+    outline: none;
+    font-size: 18px;
+    transition: 0.3s;
+    border-radius: 10px;
+    margin-top: 5px;
+}
+
+.accordion-btn:hover {
+    background-color: #e43f5a;
+    color: #fff;
+}
+
+.accordion-content {
+    padding: 0 20px;
+    display: none;
+    overflow: hidden;
+    background-color: rgba(255,255,255,0.05);
+    margin-bottom: 10px;
+    border-radius: 10px;
+}
+
+.accordion-content p {
+    margin: 10px 0;
+    font-size: 15px;
+    line-height: 1.4;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    nav ul { flex-direction: column; }
+    nav li { margin: 5px 0; }
+    section { padding: 20px; margin: 10px; }
+    header h1 { font-size: 35px; }
+}
